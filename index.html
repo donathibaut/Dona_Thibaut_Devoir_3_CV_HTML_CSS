@@ -3,41 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/style/style.css">
     <link rel="icon" type="image/png" href="assets/img/favicon.png">
     <meta name="description" content="Devoir Bilan 1 : Créer un CV en ligne HTML / CSS / Référencement">
     <title>CV Thibaut DONA</title>
 </head>
 <body>
     <header>
-        <img src="assets/img/profile-picture.jpg" alt="Photo de Profil">
-        <h1>Thibaut Dona</h1>
-        <h2>Développeur Web et Web Mobile</h2>
-        <ul class="moreInfo">
-            <li class="moreInfo__mail">
-                <img src="assets/img/mail.svg" alt="Icone d'enveloppe">
-                <a href="mailto:undefined@gmail.com">undefined@gmail.com</a>
-            </li>
-            <li class="moreInfo__address">
-                <img src="assets/img/house.svg" alt="Icone de maison">
-                <a href="https://maps.app.goo.gl/6HuMoFz18hohM3Wg7">undefined address</a>
-            </li>
-            <li class="moreInfo__phone">
-                <img src="assets/img/phone.svg" alt="Icone de téléphone">
-                <a href="tel:+33666666666">06.66.66.66.66</a>
-            </li>
-            <li class="moreInfo__drvLic">
-                <img src="assets/img/car.svg" alt="Icone de voiture">
-                <p>Permis B</p>
-            </li>
-        </ul>
+        <img class="portrait" src="assets/img/profile-picture.jpg" alt="Photo de Profil">
+        <div class="headerTxt">
+            <h1>Thibaut Dona</h1>
+            <h2>Développeur Web et Web Mobile</h2>
+            <nav>
+                <ul class="moreInfo">
+                    <!-- Utilisation de <div> dans le cadre de Flexbox -->
+                    <div class="moreInfo__col1">
+                        <li class="moreInfo__col1-mail">
+                            <img src="assets/img/mail.svg" alt="Icone d'enveloppe">
+                            <a href="mailto:donathibaut02@gmail.com">donathibaut02@gmail.com</a>
+                        </li>
+                        <li class="moreInfo__col1-address">
+                            <img src="assets/img/phone.svg" alt="Icone de téléphone">
+                            <a href="tel:+33617713169">06 17 71 31 69</a>                        
+                        </li>
+                    </div>
+                    <div class="moreInfo__col2">
+                        <li class="moreInfo__col2-phone">
+                            <img src="assets/img/house.svg" alt="Icone de maison">
+                            <a href="https://www.google.com/maps/place/01800+Pérouges/@45.8788459,5.1379385,12225m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47f4b235f7867727:0x62ce43834a496954!8m2!3d45.9081868!4d5.1713807!16zL20vMDgxN2R6?entry=ttu&g_ep=EgoyMDI1MTAwNC4wIKXMDSoASAFQAw%3D%3D">Pérouges</a>
+                        </li>
+                        <li class="moreInfo__col2-drvLic">
+                            <img src="assets/img/car.svg" alt="Icone de voiture">
+                            <p>Permis B</p>
+                        </li>
+                    </div>
+                </ul>
+            </nav>
+        </div>
     </header>
     <main>
+        <!-- Informations situées à droite -->
         <section class="mainInfo">
             <article class="mainInfo__profile">
                 <h3>Profil</h3>
-                <p>Je recherche un poste de Développeur Web et Web Mobile suite à l'obtention de mon Titre Professionnelle.<br>
-                Ce domaine est pour moi source d’épanouissement. Il est passionnant d’apprendre et de comprendre le fonctionnement d’un programme.<br>
-                Curieux et autonome, j’ai pour volonté d’intégrer votre entreprise afin de vous apporter mon savoir-faire.<br>
+                <p>Je recherche un poste de Développeur Web et Web Mobile suite à l'obtention de mon Titre Professionnelle.
+                Ce domaine est pour moi source d’épanouissement. Il est passionnant d’apprendre et de comprendre le fonctionnement d’un programme.
+                Curieux et autonome, j’ai pour volonté d’intégrer votre entreprise afin de vous apporter mon savoir-faire.
                 De plus, je pourrai, de ce fait, progresser en compétences et gagner en polyvalence, dans l'intérêt de l'entreprise.</p>
             </article>
             <article class="mainInfo__formation">
@@ -96,23 +107,25 @@
                 </ol>
             </article>
         </section>
+        <!-- Informations situées à gauche -->
         <section class="sideInfo">
             <article class="sideInfo__skill">
                 <h3>Compétences</h3>
                 <ul>
-                    <li><strong>HTML</strong> ★★★★☆</li>
-                    <li><strong>CSS</strong> ★★★★☆</li>
-                    <li><strong>Javascript</strong> ★☆☆☆☆</li>
-                    <li><strong>PHP</strong> ★☆☆☆☆</li>
-                    <li><strong>SQL</strong> ★☆☆☆☆</li>
+                    <!-- Utilisation de <span> dans le cadre de Flexbox -->
+                    <li><strong>HTML</strong> <span class="skillLvl">★★★★☆</span></li>
+                    <li><strong>CSS</strong> <span class="skillLvl">★★★★☆</span></li>
+                    <li><strong>Javascript</strong> <span class="skillLvl">★☆☆☆☆</span></li>
+                    <li><strong>PHP</strong> <span class="skillLvl">★☆☆☆☆</span></li>
+                    <li><strong>SQL</strong> <span class="skillLvl">★☆☆☆☆</span></li>
                 </ul>
             </article>
             <article class="sideInfo__lang">
                 <h3>Langues</h3>
                 <ul>
-                    <li><strong>Français</strong> Langue Maternelle</li>
-                    <li><strong>Anglais</strong> Professionnel</li>
-                    <li><strong>Italien</strong> Notions</li>
+                    <li><strong>Français</strong> <span class="langLvl">Langue Maternelle</span></li>
+                    <li><strong>Anglais</strong> <span class="langLvl">Professionnel</span></li>
+                    <li><strong>Italien</strong> <span class="langLvl">Notions</span></li>
                 </ul>
             </article>
             <article class="sideInfo__qlt">
