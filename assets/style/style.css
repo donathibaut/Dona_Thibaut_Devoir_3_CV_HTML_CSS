@@ -1,0 +1,242 @@
+/* Font : Lato */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+/* Font : Raleway */
+@font-face {
+    font-family: "Raleway";
+    src: url("../fonts/Raleway.woff2") format("woff2");
+}
+
+html {
+    font-family: "Raleway", sans-serif;
+    font-size: 1em;
+    color: #333333;
+    background-color: #f5f5f5;
+}
+
+body {
+    width: 1160px;
+    background-color: #ffffff;
+    margin: auto;
+}
+
+header {
+    display: flex;
+    align-items: center;
+}
+
+header, footer {
+    background-color: #17abb3;
+    color: #ffffff;
+}
+
+header, section {
+    padding: 30px 50px 35px;
+}
+
+header li, .mainInfo li, footer li, .sideInfo__skill li, .sideInfo__lang li {
+    list-style: none;
+}
+
+header ul, .mainInfo ol, footer ul, .sideInfo__skill ul, .sideInfo__lang ul {
+    padding-left: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+main time, h3, li::marker {
+    color: #17abb3;
+}
+
+footer {
+    padding: 15px 50px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer img {
+    width: 2em;
+}
+
+h1 {
+    font-size: 3em;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+h1, h2, h3 {
+    font-family: "Lato", sans-serif;   
+}
+
+h2 {
+    font-size: 1.7em;
+    margin-top: 10px;
+}
+
+h3 {
+    font-size: 1.5em;
+    font-weight: 500;
+    border-bottom: 1px solid rgb(227, 227, 227, 90%);
+    padding-top: 5px;
+    padding-bottom: 10px;
+}
+
+ul, ol {
+    margin: 0;
+}
+
+ol p {
+    line-height: 1em;
+}
+
+li {
+    list-style: square;
+}
+
+li::marker {
+    font-size: large;
+}
+
+small {
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+/* CLASS */
+
+/* header */
+.portrait {
+    cursor: zoom-in;
+    position: relative;
+    left: 50px;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+}
+
+.portrait__img {
+    object-fit: cover;
+    width: inherit;
+    height: inherit;
+    border-radius: inherit;
+    border: #ffffff solid 5px;
+}
+
+.headerTxt {
+    position: relative;
+    left: 350px;
+    text-align: center;
+}
+
+.moreInfo {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.moreInfo__col1, .moreInfo__col2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.moreInfo img {
+    width: 1.25em;
+}
+
+.moreInfo li {
+    display: flex;
+}
+
+.moreInfo__col2-drvLic p {
+    margin: 0;
+    
+}
+
+.moreInfo a, .moreInfo p {
+    margin-left: 0.5em;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+/* main */
+.mainInfo, .sideInfo {
+    padding-bottom: 80px;
+}
+
+.mainInfo li {
+    display: flex;
+    justify-content: space-between;
+}
+
+.mainInfo h3, p, .sideInfo li {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.mainInfo__profile p {
+    text-indent: 50px;
+    text-align: justify;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.sideInfo {
+    text-wrap: nowrap;
+    background-color: rgb(227, 227, 227, 50%);
+}
+
+/* ⚠ ".sideInfo__skill h3 {margin-top: 10px}" ajuste le premier h3 de ".sideInfo" --> donc à conserver après ".sideInfo h3" */
+.sideInfo h3 {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.sideInfo__skill h3 {
+    margin-top: 10px;
+}
+
+.sideInfo__skill li, .sideInfo__lang li {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.sideInfo__qlt ul, .sideInfo__hobby ul {
+    padding-left: 22px;
+}
+
+.sideInfo__qlt li, .sideInfo__hobby li {
+    margin: 0;
+}
+
+.skillLvl img {
+    height: 1em;
+}
+
+/* footer */
+.footer__social {
+    display: flex;
+    margin: 5px;
+    gap: 15px;
+}
+
+.footer__date {
+    margin: 0;
+}
+
+/* INTERACTIONS */
+
+.mainInfo li:hover {
+    background-color: rgb(227, 227, 227, 50%);
+    padding-left: 10px;
+    padding-right: 10px;
+    border-left: #17abb3 solid 5px;
+}
+
+.footer__social img:hover {
+    opacity: 80%;
+}
