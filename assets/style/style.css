@@ -29,8 +29,8 @@ header, footer {
     color: #ffffff;
 }
 
-header, section, footer {
-    padding: 20px 50px;
+header, section {
+    padding: 30px 50px 35px;
 }
 
 header li, .mainInfo li, footer li, .sideInfo__skill li, .sideInfo__lang li {
@@ -41,9 +41,29 @@ header ul, .mainInfo ol, footer ul, .sideInfo__skill ul, .sideInfo__lang ul {
     padding-left: 0;
 }
 
+main {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+main time, h3, li::marker {
+    color: #17abb3;
+}
+
+footer {
+    padding: 15px 50px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer img {
+    width: 2em;
+}
+
 h1 {
     font-size: 3em;
-    margin-top: 10px;
+    margin-top: 0;
     margin-bottom: 0;
 }
 
@@ -53,23 +73,23 @@ h1, h2, h3 {
 
 h2 {
     font-size: 1.7em;
-    margin-top: 0;
+    margin-top: 10px;
 }
 
 h3 {
     font-size: 1.5em;
     font-weight: 500;
     border-bottom: 1px solid rgb(227, 227, 227, 90%);
+    padding-top: 5px;
     padding-bottom: 10px;
 }
 
-main {
-    display: flex;
-    flex-direction: row-reverse;
+ul, ol {
+    margin: 0;
 }
 
-main time, h3, .skillLvl, li::marker {
-    color: #17abb3;
+ol p {
+    line-height: 1em;
 }
 
 li {
@@ -77,19 +97,31 @@ li {
 }
 
 li::marker {
-    font-size: 1.2em;
+    font-size: large;
+}
+
+small {
+    font-size: 0.8em;
+    font-style: italic;
 }
 
 /* CLASS */
 
 /* header */
 .portrait {
+    cursor: zoom-in;
     position: relative;
     left: 50px;
-    object-fit: cover;
-    width: 150px;
-    height: 150px;
+    width: 140px;
+    height: 140px;
     border-radius: 50%;
+}
+
+.portrait__img {
+    object-fit: cover;
+    width: inherit;
+    height: inherit;
+    border-radius: inherit;
     border: #ffffff solid 5px;
 }
 
@@ -131,14 +163,40 @@ li::marker {
 }
 
 /* main */
+.mainInfo, .sideInfo {
+    padding-bottom: 80px;
+}
+
+.mainInfo li {
+    display: flex;
+    justify-content: space-between;
+}
+
+.mainInfo h3, p, .sideInfo li {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
 .mainInfo__profile p {
     text-indent: 50px;
     text-align: justify;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
 .sideInfo {
     text-wrap: nowrap;
     background-color: rgb(227, 227, 227, 50%);
+}
+
+/* ⚠ ".sideInfo__skill h3 {margin-top: 10px}" ajuste le premier h3 de ".sideInfo" --> donc à conserver après ".sideInfo h3" */
+.sideInfo h3 {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.sideInfo__skill h3 {
+    margin-top: 10px;
 }
 
 .sideInfo__skill li, .sideInfo__lang li {
@@ -147,8 +205,38 @@ li::marker {
     gap: 40px;
 }
 
-/* *Besoin d'air */
+.sideInfo__qlt ul, .sideInfo__hobby ul {
+    padding-left: 22px;
+}
 
-img {
-    width: 100px;
+.sideInfo__qlt li, .sideInfo__hobby li {
+    margin: 0;
+}
+
+.skillLvl img {
+    height: 1em;
+}
+
+/* footer */
+.footer__social {
+    display: flex;
+    margin: 5px;
+    gap: 15px;
+}
+
+.footer__date {
+    margin: 0;
+}
+
+/* INTERACTIONS */
+
+.mainInfo li:hover {
+    background-color: rgb(227, 227, 227, 50%);
+    padding-left: 10px;
+    padding-right: 10px;
+    border-left: #17abb3 solid 5px;
+}
+
+.footer__social img:hover {
+    opacity: 80%;
 }
